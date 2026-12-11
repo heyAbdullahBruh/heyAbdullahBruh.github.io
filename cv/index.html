@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="MD Abu Shayed (Abdullah Shayed) - Software Developer (WEB) CV">
+  <meta name="color-scheme" content="light dark">
+  <title>MD Abu Shayed - Software Developer (WEB) CV</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="threeScene" class="scene" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark and light theme" aria-pressed="false">
+    <span class="theme-icon" aria-hidden="true">◐</span>
+    <span>Theme</span>
+  </button>
+
+  <main class="cv-shell">
+    <header class="hero card-3d" data-tilt>
+      <div class="hero-main">
+        <div class="eyebrow">SOFTWARE ENGINEERING CV</div>
+        <h1>MD ABU SHAYED</h1>
+        <div class="role">Software Developer (WEB)</div>
+        <div class="professional-name">Professional name: <strong>Abdullah Shayed</strong></div>
+        <div class="contact-row">
+          <a href="tel:+8801606873369">+8801606873369</a>
+          <span class="dot">•</span>
+          <a href="mailto:abu.shayed@proton.me">abu.shayed@proton.me</a>
+          <span class="dot">•</span>
+          <span>Cumilla, Bangladesh</span>
+        </div>
+      </div>
+
+      <div class="photo-slot" aria-label="Profile photo placeholder">
+        <!-- Paste your real photo URL into the src value below. Example: src="https://example.com/your-photo.jpg" -->
+        <img src="../hislogo.svg" alt="Abdullah Shayed profile photo" onerror="this.closest('.photo-slot').classList.add('photo-placeholder'); this.remove();">
+        <div class="photo-fallback" aria-hidden="true">
+          <span>YOUR PHOTO</span>
+          <small>Paste image URL in index.html</small>
+        </div>
+        <div class="photo-ring ring-a"></div>
+        <div class="photo-ring ring-b"></div>
+      </div>
+    </header>
+
+    <section class="section card-3d" data-tilt>
+      <div class="section-head">
+        <span class="section-kicker">01</span>
+        <h2>Professional Summary</h2>
+      </div>
+      <p class="lead">
+        Practical software developer focused on building complete web systems rather than isolated pages. Experienced across React/Next.js frontends, Node.js/Express backends, REST APIs, database-driven workflows, dashboards, admin systems, real-time features, third-party integrations, and production deployment. Work spans healthcare, real estate, hospitality, and e-commerce applications, with responsibility extending from application implementation and debugging through backend services, Linux/server configuration, and release support. Comfortable moving across the full application lifecycle when a product requires frontend, backend, API, database, and infrastructure work.
+      </p>
+    </section>
+
+    <section class="section grid-section">
+      <article class="mini-card card-3d" data-tilt>
+        <div class="section-head compact"><span class="section-kicker">02</span><h2>Core Technical Skills</h2></div>
+        <div class="skill-list">
+          <p><strong>Frontend:</strong> JavaScript, TypeScript, React, Next.js, Vite, Tailwind CSS, CSS, HTML, Framer Motion, responsive UI development</p>
+          <p><strong>Backend:</strong> Node.js, Express.js, REST APIs, authentication, authorization, validation, backend architecture</p>
+          <p><strong>Databases:</strong> MongoDB, Mongoose, PostgreSQL, SQLite, Redis</p>
+          <p><strong>Real-Time / Jobs:</strong> Socket.IO, Redis, BullMQ where applicable</p>
+          <p><strong>API / Integration:</strong> REST APIs, Webhooks, third-party APIs, email services, media/storage services, external business integrations</p>
+          <p><strong>State / Data:</strong> React state, Context, Zustand, TanStack Query, Axios, React Hook Form, Zod where applicable</p>
+          <p><strong>DevOps / Infrastructure:</strong> Linux, Git, GitHub, GitHub Actions, Docker, NGINX, PM2, Vercel, Render, Hostinger, deployment workflows</p>
+          <p><strong>Programming:</strong> JavaScript, TypeScript, Python</p>
+          <p><strong>AI-Assisted Development:</strong> Cursor, Codex, Claude, GPT, DeepSeek, GLM / Zhipu, Kimi</p>
+        </div>
+      </article>
+
+      <article class="mini-card card-3d" data-tilt>
+        <div class="section-head compact"><span class="section-kicker">03</span><h2>Engineering Capabilities</h2></div>
+        <ul class="tight-list">
+          <li>Full-stack web application development across frontend, backend, API, database, and deployment layers.</li>
+          <li>REST API design and implementation, including authentication, authorization, validation, business rules, and frontend/API contract handling.</li>
+          <li>Dashboard and admin-panel engineering for operational workflows, data management, user management, and business processes.</li>
+          <li>Database-driven application development with data modeling, persistence, query integration, caching, and service integration.</li>
+          <li>Real-time features such as notifications, live events, and socket-based application communication.</li>
+          <li>Third-party service integration covering email delivery, media/image handling, storage, external APIs, and webhooks.</li>
+          <li>Production deployment, Linux/server configuration, environment management, runtime processes, domains, and troubleshooting.</li>
+          <li>Debugging across frontend, backend, API, database, deployment, and integration layers.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="section card-3d" data-tilt>
+      <div class="section-head"><span class="section-kicker">04</span><h2>Professional Experience</h2></div>
+      <div class="experience">
+        <div class="experience-title-row">
+          <div>
+            <h3>Software Developer (WEB)</h3>
+            <div class="muted">Pietenium · Bangladesh</div>
+          </div>
+          <span class="status-chip">Frontend · Backend · DevOps</span>
+        </div>
+        <ul class="tight-list">
+          <li>Build and maintain web applications, backend services, REST APIs, dashboards, and administrative systems for business workflows.</li>
+          <li>Develop React and Next.js interfaces with responsive layouts, reusable components, application state, forms, data fetching, and frontend validation.</li>
+          <li>Implement Node.js and Express.js backend services, REST APIs, authentication flows, authorization rules, validation, and business logic.</li>
+          <li>Integrate databases and supporting services for application persistence, caching, real-time communication, email delivery, media handling, and external APIs.</li>
+          <li>Configure and support production deployments across Vercel, Render, Hostinger, and Linux-based environments, including NGINX and PM2 where applicable.</li>
+          <li>Debug application issues across frontend, backend, API, database, deployment, and integration layers, then refactor or reconfigure the affected components.</li>
+          <li>Use Git and GitHub-based workflows for source control, collaboration, deployment automation, and code history.</li>
+          <li>Work across complete application lifecycles, from implementation and integration through testing, deployment, maintenance, and production support.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section card-3d" data-tilt>
+      <div class="section-head"><span class="section-kicker">05</span><h2>Production Engineering Scope</h2></div>
+      <div class="scope-grid">
+        <div><h3>Frontend Engineering</h3><p>React/Next.js UI, responsive layouts, data-driven screens, forms, validation, component reuse, and client-side state.</p></div>
+        <div><h3>Backend Engineering</h3><p>Node.js/Express services, REST endpoints, authorization, validation, persistence, error handling, and application business rules.</p></div>
+        <div><h3>Operational Software</h3><p>Dashboards and admin interfaces used to manage content, records, users, workflows, and business operations.</p></div>
+        <div><h3>Infrastructure Support</h3><p>Deployment, server/runtime configuration, process management, environment variables, domain/service connections, and troubleshooting.</p></div>
+      </div>
+    </section>
+
+    <section class="section project-section">
+      <div class="section-head"><span class="section-kicker">06</span><h2>Projects</h2></div>
+      <p class="section-intro">All software projects are grouped into two status categories. Every project link is shown as a full direct URL rather than abbreviated labels such as “Live”, “Public”, “Dash”, or “API”.</p>
+
+      <div class="status-section">
+        <div class="status-title completed"><span>COMPLETED</span><i></i></div>
+
+        <article class="project-card card-3d" data-tilt>
+          <div class="project-top"><div><h3>Dr Sahidur Ortho</h3><div class="domain">Healthcare / Orthopedic web application ecosystem</div></div><span class="project-tag">Completed</span></div>
+          <p><strong>Role:</strong> Software Developer (WEB)</p>
+          <p><strong>Technology:</strong> Web application, dashboard, backend/API services; frontend and backend integration</p>
+          <div class="url-list">
+            <a href="https://drsahidurortho.net/">https://drsahidurortho.net/</a>
+            <a href="https://dash.drsahidurortho.net/">https://dash.drsahidurortho.net/</a>
+            <a href="https://api.drsahidurortho.net/">https://api.drsahidurortho.net/</a>
+          </div>
+          <ul class="tight-list"><li>Built and supported a public-facing healthcare website together with a separate dashboard and backend API layer.</li><li>Implemented connected frontend workflows backed by server-side data and APIs rather than treating the product as a static marketing site.</li><li>Handled dashboard-oriented operational workflows plus API integration between public application behavior and backend services.</li><li>Worked across application debugging, integration, deployment support, and ongoing software maintenance.</li></ul>
+        </article>
+
+        <article class="project-card card-3d" data-tilt>
+          <div class="project-top"><div><h3>Peter Chang</h3><div class="domain">Professional / portfolio web project</div></div><span class="project-tag">Completed</span></div>
+          <p><strong>Role:</strong> Software Developer (WEB)</p>
+          <p><strong>Technology:</strong> Project stack kept conservative in this CV; only verified project-level evidence is claimed</p>
+          <div class="url-list"><a href="https://peterchang.vercel.app/">https://peterchang.vercel.app/</a></div>
+          <ul class="tight-list"><li>Delivered a complete public web presence as a project reference, with emphasis on clear presentation, responsive behavior, and production-ready deployment.</li><li>Used the project as evidence of end-to-end web implementation without overstating technologies that are not verified from the available information.</li></ul>
+        </article>
+
+        <article class="project-card card-3d" data-tilt>
+          <div class="project-top"><div><h3>MatusHome Real Estate Platform</h3><div class="domain">Real estate software platform</div></div><span class="project-tag">Completed</span></div>
+          <p><strong>Role:</strong> Software Developer (WEB)</p>
+          <p><strong>Technology:</strong> Next.js, Tailwind CSS, Vite, Node.js, MongoDB-oriented backend stack, REST APIs, Redis / Upstash where applicable, deployment and server integration</p>
+          <div class="url-list">
+            <a href="https://matushome.vercel.app/">https://matushome.vercel.app/</a>
+            <a href="https://dash-matushome.vercel.app/">https://dash-matushome.vercel.app/</a>
+            <a href="https://apimatushome.vercel.app/">https://apimatushome.vercel.app/</a>
+            <a href="https://api-matushome.onrender.com/">https://api-matushome.onrender.com/</a>
+          </div>
+          <ul class="tight-list"><li>Built the public-facing real-estate application as part of a multi-interface software system with dedicated dashboard and backend/API services.</li><li>Implemented property-oriented workflows through a Next.js frontend and a Node.js/REST backend stack connected to persistent application data.</li><li>Worked across filtering, data presentation, business workflows, dashboard operations, API integration, and deployment concerns.</li><li>Supported service separation between the public application and backend/API endpoints, including deployment on Vercel and Render environments.</li></ul>
+        </article>
+
+        <article class="project-card card-3d" data-tilt>
+          <div class="project-top"><div><h3>Hotel Zenith</h3><div class="domain">Hospitality / hotel software system</div></div><span class="project-tag">Completed</span></div>
+          <p><strong>Role:</strong> Software Developer (WEB)</p>
+          <p><strong>Technology:</strong> Public web application, dashboard, backend/API service; verified technologies used selectively</p>
+          <div class="url-list">
+            <a href="https://hotelzenith.vercel.app/">https://hotelzenith.vercel.app/</a>
+            <a href="https://dashboard-hotelzenith.vercel.app/">https://dashboard-hotelzenith.vercel.app/</a>
+            <a href="https://api-hotelzenith.onrender.com/">https://api-hotelzenith.onrender.com/</a>
+          </div>
+          <ul class="tight-list"><li>Implemented a hospitality software system with a public application, operational dashboard, and backend API service.</li><li>Structured the software around hotel workflows and connected the public experience with operational data through the dashboard and API layers.</li><li>Handled frontend/backend integration, application debugging, service deployment, and production-support responsibilities.</li></ul>
+        </article>
+
+        <article class="project-card card-3d" data-tilt>
+          <div class="project-top"><div><h3>Tabeiun Medicine</h3><div class="domain">Medicine / e-commerce business software platform</div></div><span class="project-tag">Completed</span></div>
+          <p><strong>Role:</strong> Software Developer (WEB)</p>
+          <p><strong>Technology:</strong> Public storefront, dashboard, backend/API, database and integration layer; verified technologies used selectively</p>
+          <div class="url-list">
+            <a href="https://tabeiunmedicine.vercel.app/">https://tabeiunmedicine.vercel.app/</a>
+            <a href="https://dashboard-tabeiunmedicine.vercel.app/">https://dashboard-tabeiunmedicine.vercel.app/</a>
+            <a href="https://apitabieiun.onrender.com/">https://apitabieiun.onrender.com/</a>
+          </div>
+          <ul class="tight-list"><li>Developed a medicine-business software platform with a public storefront, operational dashboard, and backend/API service.</li><li>Implemented product-oriented business workflows across the public application and dashboard, connected through backend services and persistent application data.</li><li>Worked across frontend experience, backend/API behavior, deployment, and business workflow troubleshooting.</li></ul>
+        </article>
+
+        <article class="project-card card-3d" data-tilt>
+          <div class="project-top"><div><h3>Federal Blood Wave</h3><div class="domain">Social impact / blood donor community platform</div></div><span class="project-tag">Completed</span></div>
+          <p><strong>Role:</strong> Founder, volunteer project</p>
+          <p><strong>Technology:</strong> Web platform and community workflow software; technology stack intentionally described conservatively</p>
+          <div class="url-list"><a href="https://federalbloodwave.vercel.app/">https://federalbloodwave.vercel.app/</a></div>
+          <ul class="tight-list"><li>Built a technology-driven community platform focused on connecting donor and recipient workflows in a practical web-based system.</li><li>Implemented user-facing and administrative functionality around a real-world community problem, emphasizing usable workflows rather than promotional presentation.</li><li>Used software development to support a social-impact initiative without making unverified medical or impact claims.</li></ul>
+        </article>
+
+        <article class="project-card card-3d" data-tilt>
+          <div class="project-top"><div><h3>SATMaster</h3><div class="domain">Education / learning platform project</div></div><span class="project-tag">Completed</span></div>
+          <p><strong>Role:</strong> Independent software project</p>
+          <p><strong>Technology:</strong> Web application; stack not overstated beyond available project information</p>
+          <div class="url-list"><a href="https://satmaster.vercel.app/">https://satmaster.vercel.app/</a></div>
+          <ul class="tight-list"><li>Built as an independent software initiative demonstrating product-oriented web development and structured application workflows.</li></ul>
+        </article>
+
+        <article class="project-card card-3d" data-tilt>
+          <div class="project-top"><div><h3>UniFinder USA</h3><div class="domain">Education / university discovery project</div></div><span class="project-tag">Completed</span></div>
+          <p><strong>Role:</strong> Independent software project</p>
+          <p><strong>Technology:</strong> Web application; stack not overstated beyond available project information</p>
+          <div class="url-list"><a href="https://unifinderusa.vercel.app/">https://unifinderusa.vercel.app/</a></div>
+          <ul class="tight-list"><li>Built as an independent software initiative centered on structured information discovery and user-facing web workflows.</li></ul>
+        </article>
+
+        <article class="project-card card-3d" data-tilt>
+          <div class="project-top"><div><h3>UnivSearch</h3><div class="domain">Education / university search project</div></div><span class="project-tag">Completed</span></div>
+          <p><strong>Role:</strong> Independent software project</p>
+          <p><strong>Technology:</strong> Web application; stack not overstated beyond available project information</p>
+          <div class="url-list"><a href="https://univsearch.vercel.app/">https://univsearch.vercel.app/</a></div>
+          <ul class="tight-list"><li>Built as an independent software project focused on search-oriented information access and application workflow design.</li></ul>
+        </article>
+
+        <article class="project-card card-3d" data-tilt>
+          <div class="project-top"><div><h3>GLOBAL 120</h3><div class="domain">Corporate intelligence / research dashboard</div></div><span class="project-tag">Completed</span></div>
+          <p><strong>Role:</strong> Independent software project</p>
+          <p><strong>Technology:</strong> Interactive dashboard, comparison workflows, market and financial research presentation</p>
+          <div class="url-list"><a href="https://pietenium.github.io/">https://pietenium.github.io/</a></div>
+          <ul class="tight-list"><li>Built an interactive corporate intelligence dashboard exploring 120 public corporations through market capitalization, financial statements, shareholder statistics, business models, global market presence, comparison tools, and research methodology.</li><li>Designed the project around structured exploration rather than a simple static page, with data presentation and comparison as the primary interaction model.</li><li>Used the project to demonstrate the ability to translate research-heavy requirements into a software interface with multiple information views.</li></ul>
+        </article>
+      </div>
+
+      <div class="status-section running-block">
+        <div class="status-title running"><span>RUNNING</span><i></i></div>
+
+        <article class="project-card running card-3d" data-tilt>
+          <div class="project-top"><div><h3>Global Real Estate X</h3><div class="domain">Real estate multi-interface software platform</div></div><span class="project-tag">Running</span></div>
+          <p><strong>Role:</strong> Software Developer (WEB) - Current Development Project</p>
+          <p><strong>Technology:</strong> Next.js / React ecosystem, Vite, Tailwind CSS, Node.js, REST API, PostgreSQL / SQLite experimentation or implementation, dashboard architecture</p>
+          <div class="url-list"><a href="https://globalrealestatex.vercel.app/">https://globalrealestatex.vercel.app/</a></div>
+          <ul class="tight-list"><li>Developed the public interface as one part of a broader real-estate platform that also includes administrative and agent-facing interfaces plus an API server.</li><li>Worked across real-estate workflows that require more than public property pages, including operational dashboard architecture, data management, and backend integration.</li><li>Worked with relational database options including PostgreSQL and SQLite within the application development context, keeping persistence and business workflows aligned with backend requirements.</li><li>Implemented the frontend/backend contract through REST APIs and integrated the application with its supporting services and deployment environment.</li></ul>
+        </article>
+
+        <article class="project-card running card-3d" data-tilt>
+          <div class="project-top"><div><h3>Hoterstellar</h3><div class="domain">Hospitality / hotel software</div></div><span class="project-tag">Running</span></div>
+          <p><strong>Role:</strong> Software Developer (WEB) - Current Development Project</p>
+          <p><strong>Technology:</strong> Ongoing application and dashboard repositories; current work is not publicly live</p>
+          <div class="url-list">
+            <a href="https://github.com/heyAbdullahBruh/hoterstellar_sr">https://github.com/heyAbdullahBruh/hoterstellar_sr</a>
+            <a href="https://github.com/heyAbdullahBruh/hoterstellar_dash">https://github.com/heyAbdullahBruh/hoterstellar_dash</a>
+          </div>
+          <ul class="tight-list"><li>Current software project under active development for hotel operations and related application workflows.</li><li>Development is organized across a primary application repository and a separate dashboard repository, reflecting the multi-interface structure used across the broader software work.</li><li>The project is intentionally labeled as ongoing and not presented as a public production deployment.</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section grid-section">
+      <article class="mini-card card-3d" data-tilt>
+        <div class="section-head compact"><span class="section-kicker">07</span><h2>GitHub / Public Technical Work</h2></div>
+        <p><strong>GitHub:</strong> <a href="https://github.com/heyabdullahbruh/">https://github.com/heyabdullahbruh/</a></p>
+        <ul class="tight-list"><li>DSA and JavaScript problem-solving repositories demonstrating programming fundamentals and algorithmic practice.</li><li>MizTypescript and other TypeScript-oriented repositories demonstrating language experimentation and typed application development practice.</li><li>Python learning and exercise repositories demonstrating continued language development beyond the primary JavaScript stack.</li><li>Public repositories are represented as technical learning and engineering evidence, not inflated into commercial production experience.</li></ul>
+      </article>
+      <article class="mini-card card-3d" data-tilt>
+        <div class="section-head compact"><span class="section-kicker">08</span><h2>AI-Assisted Development Workflow</h2></div>
+        <p>AI tools are used as development aids rather than as a professional specialization. The workflow supports faster code exploration, debugging, implementation assistance, research, refactoring, documentation, and development acceleration while engineering decisions remain grounded in the application requirements and codebase.</p>
+        <p><strong>Tools:</strong> Cursor, Codex, Claude, GPT, DeepSeek, GLM / Zhipu, Kimi</p>
+      </article>
+    </section>
+
+    <section class="section card-3d" data-tilt>
+      <div class="section-head"><span class="section-kicker">09</span><h2>DevOps / Deployment Practice</h2></div>
+      <ul class="tight-list two-col-list">
+        <li>Deploy and support web applications and backend services across Vercel, Render, Hostinger, and Linux-based environments.</li>
+        <li>Work with Git/GitHub and GitHub Actions for source control and deployment workflows; use Docker where supported by the project.</li>
+        <li>Configure and troubleshoot NGINX and PM2 in applicable server environments, including service processes, routing, and application runtime configuration.</li>
+        <li>Handle API deployment, domain/subdomain connections, environment configuration, database/service integration, and production debugging as part of the application lifecycle.</li>
+      </ul>
+    </section>
+
+    <section class="section card-3d" data-tilt>
+      <div class="section-head"><span class="section-kicker">10</span><h2>Certifications</h2></div>
+      <div class="cert-grid">
+        <div><strong>Backend REST API with Node JS</strong><span>Udemy · July 2025</span></div>
+        <div><strong>Python Complete Course For Python Beginners</strong><span>Udemy · July 2025</span></div>
+        <div><strong>HTML5 & CSS3 Complete Course</strong><span>Udemy · July 2025</span></div>
+        <div><strong>JavaScript Mastery From Basics to Advanced</strong><span>Udemy · July 2025</span></div>
+        <div><strong>MySQL Database Development Mastery</strong><span>Udemy · July 2025</span></div>
+        <div><strong>React.JS Course: The Complete Course for Beginners To Advance</strong><span>Udemy · July 2025</span></div>
+      </div>
+    </section>
+
+    <section class="section grid-section">
+      <article class="mini-card card-3d" data-tilt>
+        <div class="section-head compact"><span class="section-kicker">11</span><h2>Education</h2></div>
+        <div class="edu-item"><h3>Higher Secondary Certificate (HSC)</h3><p>Sher-E-Bangla Nagar Govt. Boys College · Science · 2024 · GPA: 4.50</p><span>Strong subject: Higher Mathematics</span></div>
+        <div class="edu-item"><h3>Secondary School Certificate (SSC)</h3><p>Kutumbpur High School · Science · 2022 · GPA: 4.80</p><span>Strong subject: Higher Mathematics</span></div>
+      </article>
+      <article class="mini-card card-3d" data-tilt>
+        <div class="section-head compact"><span class="section-kicker">12</span><h2>Languages & Interests</h2></div>
+        <p><strong>English:</strong> C1</p>
+        <p><strong>Bangla:</strong> Native</p>
+        <div class="interest-list"><span>Novel reading</span><span>Thriller books and movies</span><span>Football</span><span>Critical problem solving in programming</span></div>
+      </article>
+    </section>
+
+    <section class="section card-3d online" data-tilt>
+      <div class="section-head"><span class="section-kicker">13</span><h2>Professional Online Presence</h2></div>
+      <div class="direct-links">
+        <p><strong>Personal Website</strong><a href="https://heyabdullahbruh.github.io/">https://heyabdullahbruh.github.io/</a></p>
+        <p><strong>GitHub</strong><a href="https://github.com/heyabdullahbruh">https://github.com/heyabdullahbruh</a></p>
+        <p><strong>LinkedIn</strong><a href="https://www.linkedin.com/in/heyAbdullahBro">https://www.linkedin.com/in/heyAbdullahBro</a></p>
+        <p><strong>DEV</strong><a href="https://dev.to/heyabdullahbruh">https://dev.to/heyabdullahbruh</a></p>
+        <p><strong>Portfolio / Selected Work</strong><a href="https://pietenium.vercel.app/our-works">https://pietenium.vercel.app/our-works</a></p>
+      </div>
+    </section>
+
+    <footer class="cv-footer">
+      <span>MD ABU SHAYED · SOFTWARE DEVELOPER (WEB)</span>
+      <span>Frontend · Backend · APIs · Databases · Dashboards · Deployment</span>
+    </footer>
+  </main>
+
+  <script type="module" src="./script.js"></script>
+</body>
+</html>
